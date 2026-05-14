@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Build Master | Покрокова Інструкція</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Exo+2:wght@300;600&display=swap"
+        rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">HARDWARE<span class="text-neon">EXPERT</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#cpu">CPU</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#cooling">Охолодження</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#psu">БЖ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#cables">Кабелі</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gpu">GPU</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <header class="hero">
+        <div class="container text-center" data-aos="zoom-in">
+            <h1 class="glitch">ULTIMATE PC BUILD</h1>
+            <p class="lead text-uppercase">Від першого гвинта до запуску</p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <section id="cpu" class="step-section" data-aos="fade-right">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="step-num">01</div>
+                    <h2 class="section-title text-green">Процесор</h2>
+                    <p>Акуратно встановіть CPU в сокет. Пам'ятайте про орієнтацію: золотий трикутник на куті процесора
+                        має збігатися з міткою на материнській платі.</p>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="проц.jpg" class="img-fluid rounded-4 glow-border-green" alt="Процесор">
+                </div>
+            </div>
+        </section>
+
+        <section id="cooling" class="step-section" data-aos="fade-left">
+            <div class="row align-items-center flex-lg-row-reverse">
+                <div class="col-md-6">
+                    <div class="step-num">02</div>
+                    <h2 class="section-title text-blue">Охолодження</h2>
+                    <p>Нанесіть термопасту (якщо її немає на підошві кулера). Закріпіть систему охолодження рівномірно
+                        та підключіть провід до роз'єму <strong>CPU_FAN</strong>.</p>
+                    <div class="alert-tech">Порада: Зніміть захисну плівку з кулера перед встановленням!</div>
+                </div>
+                <div class="col-md-5 text-center">
+                    <img src="Gemini_Generated_Image_mbgpp1mbgpp1mbgp.png" class="img-fluid rounded-4 glow-border-blue" alt="Охолодження">
+                </div>
+            </div>
+        </section>
+
+        <section id="psu" class="step-section" data-aos="fade-right">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="step-num">03</div>
+                    <h2 class="section-title text-purple">Блок живлення</h2>
+                    <p>Встановіть БЖ у корпус вентилятором вниз. Протягніть основні кабелі (24-pin для плати та 8-pin
+                        для процесора) до відповідних роз'ємів.</p>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="Gemini_Generated_Image_es55e3es55e3es55.png"
+                        class="img-fluid rounded-4 glow-border-purple" alt="Блок живлення">
+                </div>
+            </div>
+        </section>
+
+        <section id="cables" class="step-section" data-aos="fade-left">
+            <div class="row align-items-center flex-lg-row-reverse">
+                <div class="col-lg-6">
+                    <div class="step-num">04</div>
+                    <h2 class="section-title text-blue">Кабель-менеджмент</h2>
+                    <p>Перш ніж ставити відеокарту, впорядкуйте дроти за допомогою стяжок. Це забезпечить кращий обдув
+                        та естетичний вигляд через скло корпусу.</p>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="кабель.webp"
+                        class="img-fluid rounded-4 glow-border-blue" alt="Кабелі">
+                </div>
+            </div>
+        </section>
+
+
+        <section id="gpu" class="step-section" data-aos="fade-right">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="step-num">05</div>
+                    <h2 class="section-title text-orange">Відеокарта (GPU)</h2>
+                    <p>Встановіть відеокарту в перший слот PCIe. Закріпіть її гвинтами та підключіть кабелі додаткового
+                        живлення від БЖ (6+2 pin).</p>
+                    <div class="alert-warning-tech">Увага: Переконайтеся, що засувка на слоті материнської плати
+                        клацнула.</div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="https://images.unsplash.com/photo-1591405351990-4726e331f141?q=80&w=1000"
+                        class="img-fluid rounded-4 glow-border-orange" alt="Відеокарта">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+   
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+</body>
+
+</html>
